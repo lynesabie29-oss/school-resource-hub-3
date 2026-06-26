@@ -1,0 +1,10 @@
+Options -Indexes
+<Files "*.sql">
+    Require all denied
+</Files>
+<FilesMatch "^(config|includes)/">
+    Require all denied
+</FilesMatch>
+ErrorDocument 404 /school-resource-hub/404.php
+ErrorDocument 403 /school-resource-hub/403.php
+ErrorDocument 500 /school-resource-hub/500.php
